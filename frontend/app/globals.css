@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f9f8f6;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(92, 107, 93, 0.06) 1px, transparent 0),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(244, 201, 168, 0.18), transparent),
+    radial-gradient(ellipse 55% 45% at 0% 100%, rgba(155, 181, 154, 0.14), transparent),
+    radial-gradient(ellipse 40% 30% at 80% 90%, rgba(240, 215, 140, 0.12), transparent);
+  background-size: 24px 24px, 100% 100%, 100% 100%, 100% 100%;
+  color: #2c302e;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-moss focus:ring-offset-2 focus:ring-offset-paper;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-spin {
+  animation: spin 0.8s linear infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.emoji-sm {
+  @apply text-xl leading-none sm:text-2xl;
+}
+
+.emoji-md {
+  @apply text-2xl leading-none sm:text-3xl;
+}
+
+.emoji-lg {
+  @apply text-3xl leading-none sm:text-4xl;
+}
+
+.emoji-xl {
+  @apply text-4xl leading-none sm:text-5xl;
+}
+
+.cartoon-panel {
+  @apply rounded-lg border border-line bg-gradient-to-br from-peach/30 via-white to-sage/20 shadow-card;
+}
+
+.dashboard-card {
+  @apply rounded-lg border border-line bg-white shadow-card;
+}
+
+.paper-panel {
+  @apply rounded-lg border border-line bg-gradient-to-r from-sand/50 via-paper to-sage/10;
+}

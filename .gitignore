@@ -1,0 +1,49 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+backend/.venv/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents (keep folder marker only)
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Coverage and logs
+coverage/
+*.log
+npm-debug.log*

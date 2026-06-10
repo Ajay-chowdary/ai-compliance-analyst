@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is the breach notification period?",
+    "expected_answer_contains": ["72 hours"],
+    "expected_citation_page": 7,
+    "expected_risk_level": "medium"
+  },
+  {
+    "question": "Does the contract mention HIPAA?",
+    "expected_answer_contains": ["not mentioned", "does not provide enough evidence"],
+    "expected_risk_level": "low"
+  },
+  {
+    "question": "Does this vendor contract define liability limits?",
+    "expected_answer_contains": ["liability"],
+    "expected_risk_level": "medium"
+  }
+]
